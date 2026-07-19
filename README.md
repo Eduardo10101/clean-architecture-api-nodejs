@@ -374,4 +374,4 @@ Projeto desenvolvido com o objetivo de aplicar boas práticas de desenvolvimento
 
 GitHub:
 
-https://github.com/Eduardo10101
+https://github.com/devEduLucas
